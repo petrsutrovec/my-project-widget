@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Privacy policy – WidgetBar</title>
-<meta name="description" content="Privacy policy of WidgetBar: what it reads from a Google account and where the data stays.">
+<meta name="description" content="Privacy policy of WidgetBar: what the program reads, where the data stays and which services it contacts.">
 <style>:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#0e0f0f;color:#fcfbff;font:17px/1.6 "Segoe UI Variable Text","Segoe UI",system-ui,sans-serif}
 main{max-width:680px;margin:0 auto;padding:56px 24px 72px}h1{font-size:34px;line-height:1.2;margin:28px 0 12px}h2{font-size:20px;margin:32px 0 6px}p,ul{margin:0 0 14px;color:#c9cbcc}li{margin-bottom:6px}
 a{color:#ff6b62}a:focus-visible{outline:2px solid #ff6b62;outline-offset:3px}.znak{display:block;width:72px;height:72px}.cs{margin-top:52px;padding-top:12px;border-top:1px solid #2c2f2f}.cs h1{font-size:26px}</style>
@@ -13,49 +13,65 @@ a{color:#ff6b62}a:focus-visible{outline:2px solid #ff6b62;outline-offset:3px}.zn
 <main>
 <svg class="znak" viewBox="0 0 64 64" role="img" aria-label="WidgetBar"><circle cx="32" cy="32" r="32" fill="#1b1d1d"/><g fill="#d71921"><circle cx="18" cy="14.5" r="3.1"/><circle cx="25" cy="14.5" r="3.1"/><circle cx="39" cy="14.5" r="3.1"/><circle cx="46" cy="14.5" r="3.1"/><circle cx="11" cy="21.5" r="3.1"/><circle cx="18" cy="21.5" r="3.1"/><circle cx="25" cy="21.5" r="3.1"/><circle cx="32" cy="21.5" r="3.1"/><circle cx="39" cy="21.5" r="3.1"/><circle cx="46" cy="21.5" r="3.1"/><circle cx="53" cy="21.5" r="3.1"/><circle cx="11" cy="28.5" r="3.1"/><circle cx="18" cy="28.5" r="3.1"/><circle cx="25" cy="28.5" r="3.1"/><circle cx="32" cy="28.5" r="3.1"/><circle cx="39" cy="28.5" r="3.1"/><circle cx="46" cy="28.5" r="3.1"/><circle cx="53" cy="28.5" r="3.1"/><circle cx="18" cy="35.5" r="3.1"/><circle cx="25" cy="35.5" r="3.1"/><circle cx="32" cy="35.5" r="3.1"/><circle cx="39" cy="35.5" r="3.1"/><circle cx="46" cy="35.5" r="3.1"/><circle cx="25" cy="42.5" r="3.1"/><circle cx="32" cy="42.5" r="3.1"/><circle cx="39" cy="42.5" r="3.1"/><circle cx="32" cy="49.5" r="3.1"/></g></svg>
 <h1>Privacy policy</h1>
-<p>This policy covers WidgetBar (previously My Project Widget) and its access to a Google account. Effective 1 January 2027.</p>
-<h2>What WidgetBar accesses and why</h2>
+<p>This policy covers WidgetBar 1.9 and newer (previously My Project Widget). Updated 2 January 2027.</p>
+<p>The author receives no data from the program and runs no server for it. There are no ads and no usage tracking.</p>
+<h2>Connected calendars</h2>
 <ul>
-<li><strong>Google Calendar (read only):</strong> the list of your calendars, to know which ones you own and have switched on, and the titles, dates, times and your own attendance reply of their events. This is used only to show the events in the desktop calendar, count down to them and announce that one has started. WidgetBar cannot change your calendar.</li>
-<li><strong>Google Assistant:</strong> used only to send commands to home devices that you trigger by clicking.</li>
+<li>You connect Google Calendar or another calendar by pasting its secret .ics link. There is no sign-in and WidgetBar has no access to your Google account.</li>
+<li>The program downloads the calendar directly from its provider every ten minutes. It uses the events only to show them, count down to them and remind you of them. It cannot change the calendar.</li>
+<li>The link is stored only on your computer, encrypted for your Windows account.</li>
+<li>Events from a connected calendar are kept only in the memory of the running program. If you choose one for the countdown, only its technical identifier is saved on your computer.</li>
 </ul>
-<p>Each permission is asked for separately, only when you connect that service.</p>
-<h2>Where the data is</h2>
+<h2>What stays on your computer</h2>
 <ul>
-<li>Calendar events are kept only in the memory of the running program. They are not written to disk. If you choose an event for the countdown, only its technical identifier is saved on your computer.</li>
-<li>Google access credentials are stored only on your computer, encrypted for your Windows account.</li>
-<li>Names of home devices and their last settings are stored only on your computer.</li>
-<li>Device commands are sent directly to Google. A spoken Assistant reply may be played and is not stored.</li>
+<li>Settings, your own events, notes, the notebook, smaller copies of photos for the Photo widget, pinned clipboard items, screen recordings and game screenshots.</li>
+<li>Messages shown in the top bar. Their history covers the last seven days, is encrypted for your Windows account and can be turned off in the settings.</li>
 </ul>
-<h2>Sharing</h2>
-<p>Google user data is not shared with anyone. The program talks to Google directly from your computer, the author receives no data and runs no server. Google user data is not sold, used for advertising or used to train artificial intelligence. WidgetBar’s use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
-<h2>Keeping and deleting data</h2>
-<p>Calendar events disappear from memory when you close the program or disconnect the calendar. The Disconnect button in Settings → Connect deletes the stored credentials. You can also remove access in your <a href="https://myaccount.google.com/connections">Google account settings</a>. Uninstalling with settings removes the rest.</p>
+<h2>Services the program contacts</h2>
+<ul>
+<li><strong>Open-Meteo</strong> gets the name of the city you search for and its approximate location, for the weather.</li>
+<li><strong>LRCLIB</strong> gets the song title and artist, to find the lyrics. You can turn this off in the settings.</li>
+<li><strong>GitHub</strong> provides updates of the program.</li>
+<li><strong>Cloudflare (1.1.1.1)</strong> is pinged to measure the internet response time while the game menu is open.</li>
+<li><strong>Your calendar provider</strong>, if you connect a calendar.</li>
+</ul>
+<p>As with any internet connection, these services see your IP address.</p>
+<h2>Deleting data</h2>
+<p>The Remove button next to a calendar in the settings deletes its link and events from the program. The link itself stays valid until you reset it in Google Calendar settings. When uninstalling, you can choose to delete the settings, notes and photo copies too. Screen recordings and game screenshots stay in your Videos and Pictures folders.</p>
+<p>Versions before 1.9 connected Google Calendar by signing in. That access is no longer used. Its stored data is deleted once you connect a calendar by link, and you can remove the access in your <a href="https://myaccount.google.com/connections">Google account settings</a>.</p>
 <h2>Contact</h2>
-<p>The contact e-mail is shown next to the app name on the Google consent screen.</p>
+<p>Write on <a href="https://github.com/petrsutrovec/WidgetBar/issues">GitHub</a>. Messages there are public, so do not include your calendar link.</p>
 <p><a href="index.html">Back to the home page</a></p>
 <section class="cs" lang="cs">
 <h1>Zásady ochrany soukromí</h1>
-<p>Platí pro program WidgetBar (dříve My Project Widget) a jeho přístup k účtu Google. Platnost od 1. ledna 2027.</p>
-<h2>K čemu má program přístup a proč</h2>
+<p>Platí pro program WidgetBar 1.9 a novější (dříve My Project Widget). Upraveno 2. ledna 2027.</p>
+<p>Autor z programu žádná data nedostává a nemá pro něj žádný server. Nejsou v něm reklamy ani sledování, jak ho používáš.</p>
+<h2>Připojené kalendáře</h2>
 <ul>
-<li><strong>Google Kalendář (jen čtení):</strong> seznam tvých kalendářů, aby poznal, které jsou tvoje a zapnuté, a názvy, data, časy a tvoje odpověď na pozvánku u jejich událostí. Slouží jen k tomu, aby je ukázal v kalendáři na ploše, odpočítával do nich a ohlásil jejich začátek. Kalendář měnit nemůže.</li>
-<li><strong>Asistent Google:</strong> jen k odeslání příkazů pro zařízení v domácnosti, které sám vyvoláš kliknutím.</li>
+<li>Google Kalendář nebo jiný kalendář připojíš vložením jeho tajného odkazu .ics. Nikam se nepřihlašuješ a WidgetBar nemá přístup k tvému účtu Google.</li>
+<li>Program si kalendář stahuje každých deset minut přímo od jeho poskytovatele. Události používá jen k tomu, aby je ukázal, odpočítával do nich a připomněl je. Kalendář měnit nemůže.</li>
+<li>Odkaz je uložený jen v tvém počítači, zašifrovaný pro tvůj účet Windows.</li>
+<li>Události z připojeného kalendáře jsou jen v paměti spuštěného programu. Když si některou vybereš pro odpočet, uloží se v počítači jen její technické označení.</li>
 </ul>
-<p>O každé oprávnění si program řekne zvlášť, až když danou službu propojíš.</p>
-<h2>Kde data jsou</h2>
+<h2>Co zůstává v tvém počítači</h2>
 <ul>
-<li>Události z kalendáře jsou jen v paměti spuštěného programu, na disk se neukládají. Když si některou vybereš pro odpočet, uloží se v počítači jen její technické označení.</li>
-<li>Přístupové údaje ke Googlu jsou jen v tvém počítači, zašifrované pro tvůj účet Windows.</li>
-<li>Názvy zařízení a jejich poslední nastavení jsou jen v tvém počítači.</li>
-<li>Příkazy pro zařízení se posílají přímo Googlu. Mluvená odpověď Asistenta se může přehrát, neukládá se.</li>
+<li>Nastavení, vlastní události, poznámky, zápisník, zmenšené kopie fotek pro widget Fotka, připnuté položky schránky, nahrávky obrazovky a snímky her.</li>
+<li>Zprávy, které ukazuje horní lišta. Jejich historie sahá sedm dní zpátky, je zašifrovaná pro tvůj účet Windows a jde vypnout v nastavení.</li>
 </ul>
-<h2>Komu se data předávají</h2>
-<p>Data z účtu Google nikomu. Program mluví s Googlem přímo z tvého počítače, autor žádná data nedostává a nemá žádný server. Data se neprodávají, nepoužívají k reklamě ani k trénování umělé inteligence. Používání dat z rozhraní Google se řídí zásadami <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> včetně požadavků Limited Use.</p>
-<h2>Jak dlouho se drží a jak je smazat</h2>
-<p>Události zmizí z paměti zavřením programu nebo odpojením kalendáře. Tlačítko Odpojit v Nastavení → Propojení smaže uložené přístupové údaje. Přístup jde zrušit i v <a href="https://myaccount.google.com/connections">nastavení účtu Google</a>. Ostatní odstraní odinstalace včetně nastavení.</p>
+<h2>S jakými službami se program spojuje</h2>
+<ul>
+<li><strong>Open-Meteo</strong> dostane název hledaného města a jeho přibližnou polohu, kvůli počasí.</li>
+<li><strong>LRCLIB</strong> dostane název skladby a interpreta, aby našel text písně. Jde to vypnout v nastavení.</li>
+<li><strong>GitHub</strong> poskytuje aktualizace programu.</li>
+<li><strong>Cloudflare (1.1.1.1)</strong> dostává krátký dotaz, kterým se při otevřeném herním menu měří odezva internetu.</li>
+<li><strong>Poskytovatel tvého kalendáře</strong>, pokud nějaký připojíš.</li>
+</ul>
+<p>Jako při každém spojení přes internet vidí tyto služby tvoji IP adresu.</p>
+<h2>Jak data smazat</h2>
+<p>Tlačítko Odebrat u kalendáře v nastavení smaže z programu jeho odkaz i události. Samotný odkaz platí dál, dokud ho v nastavení Google Kalendáře neresetuješ. Při odinstalaci si můžeš zvolit, že se smaže i nastavení, poznámky a kopie fotek. Nahrávky obrazovky a snímky her zůstanou ve složkách Videa a Obrázky.</p>
+<p>Verze před 1.9 připojovaly Google Kalendář přihlášením. Tenhle přístup se už nepoužívá. Uložené údaje se smažou, jakmile připojíš kalendář odkazem, a přístup můžeš zrušit v <a href="https://myaccount.google.com/connections">nastavení účtu Google</a>.</p>
 <h2>Kontakt</h2>
-<p>Kontaktní e-mail je na obrazovce souhlasu Google u názvu programu.</p>
+<p>Napiš na <a href="https://github.com/petrsutrovec/WidgetBar/issues">GitHub</a>. Zprávy tam jsou veřejné, odkaz na svůj kalendář do nich nedávej.</p>
 <p><a href="index.html">Zpět na úvodní stránku</a></p>
 </section>
 </main>
